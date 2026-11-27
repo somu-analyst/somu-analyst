@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/a98af491-7402-4172-9613-d2a139597a28
 
 <sub>▶ The 2-minute pitch. More: [feature tour and full product tour](https://somu-analyst.github.io/#work).</sub>
 
-🌐 [Website](https://somu-analyst.github.io/Job-Search-Copilot/) · 📂 [Showcase repo](https://github.com/somu-analyst/Job-Search-Copilot)
+👉 [Try the live demo](https://job-search-copilot-demo.onrender.com) · 🌐 [Website](https://somu-analyst.github.io/Job-Search-Copilot/) · 📂 [Showcase repo](https://github.com/somu-analyst/Job-Search-Copilot)
 
 - **Finds jobs from 40+ sources:** employer career systems (Greenhouse, Lever, Ashby, Workday), job-search APIs, job boards, staffing vendors, Google Groups and Gmail job alerts, scored against each person's resume.
 - **Tailors truthfully:** RAG matches every requirement to real experience, and a grounding check blocks any claim the resume can't back up.
@@ -49,7 +49,7 @@ https://github.com/user-attachments/assets/a98af491-7402-4172-9613-d2a139597a28
 
 [![WallStreet AI Ops teaser](https://raw.githubusercontent.com/somu-analyst/WallStreet_Agentic_TradeOps/main/assets/media/next/teaser.gif)](https://somu-analyst.github.io/WallStreet_Agentic_TradeOps/)
 
-▶ [Play the 2-minute video tour](https://somu-analyst.github.io/#wallstreet) · 🌐 [Website](https://somu-analyst.github.io/WallStreet_Agentic_TradeOps/) · 📂 [Showcase repo](https://github.com/somu-analyst/WallStreet_Agentic_TradeOps)
+👉 [Try the live demo](https://tradeops-nextgen.onrender.com) · ▶ [Play the 2-minute video tour](https://somu-analyst.github.io/#wallstreet) · 🌐 [Website](https://somu-analyst.github.io/WallStreet_Agentic_TradeOps/) · 📂 [Showcase repo](https://github.com/somu-analyst/WallStreet_Agentic_TradeOps)
 
 
 
